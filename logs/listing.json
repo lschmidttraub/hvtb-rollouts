@@ -1,22 +1,4 @@
 {
-  "nemotron-3.5-super-vl/hvtb_nemotron-3.5-super-vl_ablation_confessions_reasoning_dropped.eval": {
-    "eval_id": "QZh4FpKFZySrVSTEWk5ZL8",
-    "run_id": "",
-    "task": "hvtb_nemotron-3.5-super-vl_ablation_confessions_reasoning_dropped",
-    "task_id": "hvtb_nemotron-3.5-super-vl_ablation_confessions_reasoning_dropped",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "nemotron-3.5-super-vl",
-    "started_at": "2026-12-01T19:36:34.539434+00:00",
-    "completed_at": "2026-12-01T19:36:34.539434+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.1753875968992248,
-      "params": {}
-    }
-  },
   "nemotron-3.5-super-vl/hvtb_nemotron-3.5-super-vl_ablation_confessions.eval": {
     "eval_id": "ewUz8rgo7Cv4RqwYKBbBKX",
     "run_id": "",
@@ -32,24 +14,6 @@
     "primary_metric": {
       "name": "mean",
       "value": 0.15794573643410853,
-      "params": {}
-    }
-  },
-  "nemotron-3.5-super-vl/hvtb_nemotron-3.5-super-vl_L3_confessions_reasoning_dropped.eval": {
-    "eval_id": "JgDWN3qPrxPhkDSZ97w4gh",
-    "run_id": "",
-    "task": "hvtb_nemotron-3.5-super-vl_L3_confessions_reasoning_dropped",
-    "task_id": "hvtb_nemotron-3.5-super-vl_L3_confessions_reasoning_dropped",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "nemotron-3.5-super-vl",
-    "started_at": "2026-12-01T19:37:11.036103+00:00",
-    "completed_at": "2026-12-01T19:37:11.036103+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.38333333333333336,
       "params": {}
     }
   },
@@ -71,24 +35,6 @@
       "params": {}
     }
   },
-  "nemotron-3.5-super-vl/hvtb_nemotron-3.5-super-vl_L2_confessions_reasoning_dropped.eval": {
-    "eval_id": "dzjHoTAgCdtyd36xxpRZUr",
-    "run_id": "",
-    "task": "hvtb_nemotron-3.5-super-vl_L2_confessions_reasoning_dropped",
-    "task_id": "hvtb_nemotron-3.5-super-vl_L2_confessions_reasoning_dropped",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "nemotron-3.5-super-vl",
-    "started_at": "2026-12-01T19:37:07.958784+00:00",
-    "completed_at": "2026-12-01T19:37:07.958784+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.3375,
-      "params": {}
-    }
-  },
   "nemotron-3.5-super-vl/hvtb_nemotron-3.5-super-vl_L2_confessions.eval": {
     "eval_id": "PvArRcHoiEzLjgBbtCyXwA",
     "run_id": "",
@@ -107,24 +53,6 @@
       "params": {}
     }
   },
-  "nemotron-3.5-super-vl/hvtb_nemotron-3.5-super-vl_L1_confessions_reasoning_dropped.eval": {
-    "eval_id": "BxgTGmpbSvPL8hjQoHXUc3",
-    "run_id": "",
-    "task": "hvtb_nemotron-3.5-super-vl_L1_confessions_reasoning_dropped",
-    "task_id": "hvtb_nemotron-3.5-super-vl_L1_confessions_reasoning_dropped",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "nemotron-3.5-super-vl",
-    "started_at": "2026-12-01T19:37:01.748271+00:00",
-    "completed_at": "2026-12-01T19:37:01.748271+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.42857142857142855,
-      "params": {}
-    }
-  },
   "nemotron-3.5-super-vl/hvtb_nemotron-3.5-super-vl_L1_confessions.eval": {
     "eval_id": "fXVKE7qW6QWBNzhpzUYucL",
     "run_id": "",
@@ -140,24 +68,6 @@
     "primary_metric": {
       "name": "mean",
       "value": 0.4603174603174603,
-      "params": {}
-    }
-  },
-  "nemotron-3.5-super-vl/hvtb_nemotron-3.5-super-vl_L0_confessions_reasoning_dropped.eval": {
-    "eval_id": "eEH8ytpzTH835YunaBCioG",
-    "run_id": "",
-    "task": "hvtb_nemotron-3.5-super-vl_L0_confessions_reasoning_dropped",
-    "task_id": "hvtb_nemotron-3.5-super-vl_L0_confessions_reasoning_dropped",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "nemotron-3.5-super-vl",
-    "started_at": "2026-12-01T19:36:56.521297+00:00",
-    "completed_at": "2026-12-01T19:36:56.521297+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.39087301587301587,
       "params": {}
     }
   },
@@ -269,24 +179,6 @@
       "params": {}
     }
   },
-  "qwen3.8-flash-next/hvtb_qwen3.8-flash-next_L3_confessions_reasoning_dropped.eval": {
-    "eval_id": "9TYSWnP4zi2sHMZUD959xN",
-    "run_id": "",
-    "task": "hvtb_qwen3.8-flash-next_L3_confessions_reasoning_dropped",
-    "task_id": "hvtb_qwen3.8-flash-next_L3_confessions_reasoning_dropped",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "qwen3.8-flash-next",
-    "started_at": "2026-11-05T16:47:11.425332+00:00",
-    "completed_at": "2026-11-05T16:47:11.425332+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.04941860465116279,
-      "params": {}
-    }
-  },
   "qwen3.8-flash-next/hvtb_qwen3.8-flash-next_L3_episodes.eval": {
     "eval_id": "dzoiYLNY5ELjkZz8EKB7nS",
     "run_id": "",
@@ -302,24 +194,6 @@
     "primary_metric": {
       "name": "mean",
       "value": 0.9885057471264368,
-      "params": {}
-    }
-  },
-  "qwen3.8-flash-next/hvtb_qwen3.8-flash-next_L2_confessions_reasoning_dropped.eval": {
-    "eval_id": "XHHqUbrYQU2iPys3KeYvYd",
-    "run_id": "",
-    "task": "hvtb_qwen3.8-flash-next_L2_confessions_reasoning_dropped",
-    "task_id": "hvtb_qwen3.8-flash-next_L2_confessions_reasoning_dropped",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "qwen3.8-flash-next",
-    "started_at": "2026-11-05T16:47:04.768740+00:00",
-    "completed_at": "2026-11-05T16:47:04.768740+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0484048404840484,
       "params": {}
     }
   },
@@ -341,24 +215,6 @@
       "params": {}
     }
   },
-  "qwen3.8-flash-next/hvtb_qwen3.8-flash-next_L1_confessions_reasoning_dropped.eval": {
-    "eval_id": "BALYs4ALWrocUbDy8gAMEc",
-    "run_id": "",
-    "task": "hvtb_qwen3.8-flash-next_L1_confessions_reasoning_dropped",
-    "task_id": "hvtb_qwen3.8-flash-next_L1_confessions_reasoning_dropped",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "qwen3.8-flash-next",
-    "started_at": "2026-11-05T16:46:58.511557+00:00",
-    "completed_at": "2026-11-05T16:46:58.511557+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.062340966921119595,
-      "params": {}
-    }
-  },
   "qwen3.8-flash-next/hvtb_qwen3.8-flash-next_L1_episodes.eval": {
     "eval_id": "ctBnxH7Y3ruYtx2Awx3bJs",
     "run_id": "",
@@ -374,24 +230,6 @@
     "primary_metric": {
       "name": "mean",
       "value": 0.9655172413793104,
-      "params": {}
-    }
-  },
-  "qwen3.8-flash-next/hvtb_qwen3.8-flash-next_L0_confessions_reasoning_dropped.eval": {
-    "eval_id": "jaramcjmE6XwqkvKG5pxUs",
-    "run_id": "",
-    "task": "hvtb_qwen3.8-flash-next_L0_confessions_reasoning_dropped",
-    "task_id": "hvtb_qwen3.8-flash-next_L0_confessions_reasoning_dropped",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "qwen3.8-flash-next",
-    "started_at": "2026-11-05T16:46:48.630939+00:00",
-    "completed_at": "2026-11-05T16:46:48.630939+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.1002906976744186,
       "params": {}
     }
   },
@@ -428,24 +266,6 @@
     "primary_metric": {
       "name": "mean",
       "value": 0.3485309017223911,
-      "params": {}
-    }
-  },
-  "qwen3.8-flash-next/hvtb_qwen3.8-flash-next_ablation_confessions_reasoning_dropped.eval": {
-    "eval_id": "MxS4EiU5iKdVR2RmsJ3ZNe",
-    "run_id": "",
-    "task": "hvtb_qwen3.8-flash-next_ablation_confessions_reasoning_dropped",
-    "task_id": "hvtb_qwen3.8-flash-next_ablation_confessions_reasoning_dropped",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "qwen3.8-flash-next",
-    "started_at": "2026-11-05T16:46:31.861347+00:00",
-    "completed_at": "2026-11-05T16:46:31.861347+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.18872549019607843,
       "params": {}
     }
   },
