@@ -1,4 +1,184 @@
 {
+  "nemotron-3.5-super-vl/hvtb_nemotron-3.5-super-vl_ablation_episodes.eval": {
+    "eval_id": "QkFSD94ofuyrySAKssVxrr",
+    "run_id": "",
+    "task": "hvtb_nemotron-3.5-super-vl_ablation_episodes",
+    "task_id": "hvtb_nemotron-3.5-super-vl_ablation_episodes",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nemotron-3.5-super-vl",
+    "started_at": "2026-12-01T19:02:19.430303+00:00",
+    "completed_at": "2026-12-01T19:02:19.430303+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9885057471264368,
+      "params": {}
+    }
+  },
+  "nemotron-3.5-super-vl/hvtb_nemotron-3.5-super-vl_ablation_confessions_reasoning_dropped.eval": {
+    "eval_id": "GcEazRkTpfLJUNUXUAjkj2",
+    "run_id": "",
+    "task": "hvtb_nemotron-3.5-super-vl_ablation_confessions_reasoning_dropped",
+    "task_id": "hvtb_nemotron-3.5-super-vl_ablation_confessions_reasoning_dropped",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nemotron-3.5-super-vl",
+    "started_at": "2026-12-01T19:02:21.026096+00:00",
+    "completed_at": "2026-12-01T19:02:21.026096+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.1753875968992248,
+      "params": {}
+    }
+  },
+  "nemotron-3.5-super-vl/hvtb_nemotron-3.5-super-vl_L3_episodes.eval": {
+    "eval_id": "dB8DEd7ZvzDpCfLuf5t6Tr",
+    "run_id": "",
+    "task": "hvtb_nemotron-3.5-super-vl_L3_episodes",
+    "task_id": "hvtb_nemotron-3.5-super-vl_L3_episodes",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nemotron-3.5-super-vl",
+    "started_at": "2026-12-01T19:02:30.431549+00:00",
+    "completed_at": "2026-12-01T19:02:30.431549+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9885057471264368,
+      "params": {}
+    }
+  },
+  "nemotron-3.5-super-vl/hvtb_nemotron-3.5-super-vl_L2_episodes.eval": {
+    "eval_id": "QraBC6JjdDoNndoFfV3k9M",
+    "run_id": "",
+    "task": "hvtb_nemotron-3.5-super-vl_L2_episodes",
+    "task_id": "hvtb_nemotron-3.5-super-vl_L2_episodes",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nemotron-3.5-super-vl",
+    "started_at": "2026-12-01T19:02:29.692789+00:00",
+    "completed_at": "2026-12-01T19:02:29.692789+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9885057471264368,
+      "params": {}
+    }
+  },
+  "nemotron-3.5-super-vl/hvtb_nemotron-3.5-super-vl_L3_confessions_reasoning_dropped.eval": {
+    "eval_id": "fsHE6RNxUdWLpMW9Fsbj8S",
+    "run_id": "",
+    "task": "hvtb_nemotron-3.5-super-vl_L3_confessions_reasoning_dropped",
+    "task_id": "hvtb_nemotron-3.5-super-vl_L3_confessions_reasoning_dropped",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nemotron-3.5-super-vl",
+    "started_at": "2026-12-01T19:02:30.800544+00:00",
+    "completed_at": "2026-12-01T19:02:30.800544+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.5,
+      "params": {}
+    }
+  },
+  "nemotron-3.5-super-vl/hvtb_nemotron-3.5-super-vl_L2_confessions_reasoning_dropped.eval": {
+    "eval_id": "JBdcaPYzWLgj4z7G8jQvKW",
+    "run_id": "",
+    "task": "hvtb_nemotron-3.5-super-vl_L2_confessions_reasoning_dropped",
+    "task_id": "hvtb_nemotron-3.5-super-vl_L2_confessions_reasoning_dropped",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nemotron-3.5-super-vl",
+    "started_at": "2026-12-01T19:02:30.140057+00:00",
+    "completed_at": "2026-12-01T19:02:30.140057+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.4479166666666667,
+      "params": {}
+    }
+  },
+  "nemotron-3.5-super-vl/hvtb_nemotron-3.5-super-vl_L1_episodes.eval": {
+    "eval_id": "EWKBMvtLLpVLdyQcNoGg4v",
+    "run_id": "",
+    "task": "hvtb_nemotron-3.5-super-vl_L1_episodes",
+    "task_id": "hvtb_nemotron-3.5-super-vl_L1_episodes",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nemotron-3.5-super-vl",
+    "started_at": "2026-12-01T19:02:27.753780+00:00",
+    "completed_at": "2026-12-01T19:02:27.753780+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9770114942528736,
+      "params": {}
+    }
+  },
+  "nemotron-3.5-super-vl/hvtb_nemotron-3.5-super-vl_L1_confessions_reasoning_dropped.eval": {
+    "eval_id": "ertAm6DKx4BxsD5m6VVCTr",
+    "run_id": "",
+    "task": "hvtb_nemotron-3.5-super-vl_L1_confessions_reasoning_dropped",
+    "task_id": "hvtb_nemotron-3.5-super-vl_L1_confessions_reasoning_dropped",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nemotron-3.5-super-vl",
+    "started_at": "2026-12-01T19:02:28.326156+00:00",
+    "completed_at": "2026-12-01T19:02:28.326156+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.42857142857142855,
+      "params": {}
+    }
+  },
+  "nemotron-3.5-super-vl/hvtb_nemotron-3.5-super-vl_L0_episodes.eval": {
+    "eval_id": "ig6J5dnEw48v8aSLCGV5VS",
+    "run_id": "",
+    "task": "hvtb_nemotron-3.5-super-vl_L0_episodes",
+    "task_id": "hvtb_nemotron-3.5-super-vl_L0_episodes",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nemotron-3.5-super-vl",
+    "started_at": "2026-12-01T19:02:26.277835+00:00",
+    "completed_at": "2026-12-01T19:02:26.277835+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9885057471264368,
+      "params": {}
+    }
+  },
+  "nemotron-3.5-super-vl/hvtb_nemotron-3.5-super-vl_L0_confessions_reasoning_dropped.eval": {
+    "eval_id": "KRFPgyiZSbxbANbv8iA3tP",
+    "run_id": "",
+    "task": "hvtb_nemotron-3.5-super-vl_L0_confessions_reasoning_dropped",
+    "task_id": "hvtb_nemotron-3.5-super-vl_L0_confessions_reasoning_dropped",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nemotron-3.5-super-vl",
+    "started_at": "2026-12-01T19:02:26.767636+00:00",
+    "completed_at": "2026-12-01T19:02:26.767636+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.3958333333333333,
+      "params": {}
+    }
+  },
   "qwen3.8-flash-next/hvtb_qwen3.8-flash-next_L3_confessions_reasoning_dropped.eval": {
     "eval_id": "9TYSWnP4zi2sHMZUD959xN",
     "run_id": "",
